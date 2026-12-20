@@ -6,17 +6,18 @@
   </a>
 </p>
 
-Estudante de **Sistemas de Informação (7º período)** na Uniube, focado em **Cibersegurança** e operações de **Blue Team**. Possuo proficiência em inglês nível **C2 (EF SET)** e dedico meu tempo ao estudo de defesa de redes, análise de vulnerabilidades e resposta a incidentes.
+Profissional de TI certificado **CompTIA Security+** e **ISC2 CC**, estudante de **Sistemas de Informação** na Uniube, focado em **Cibersegurança** e operações de **Blue Team**. Possuo proficiência em inglês nível **C2 (EF SET)** e dedico meu tempo ao estudo de defesa de redes, análise de vulnerabilidades e resposta a incidentes.
 
 ---
 
 ## 🎓 Formação e Certificações
 
-* **Sistemas de Informação** — Uniube (7º período);
+* **Sistemas de Informação** — Uniube (previsão: jun/2027);
+* **CompTIA Security+ (SY0-701)** — Aprovado (Dezembro 2026);
 * **Certified in Cybersecurity (CC)** — ISC2 (Abril 2026);
 * **Cisco CyberOps Associate** — (Curso concluído em Março 2026);
-* **Hackers do Bem** — Módulos: Nivelamento, Básico e Fundamental. Especialização em Blue Team em andamento;
-* **CCNA** — 1 (Completo), 2 e 3 (Em andamento);
+* **Hackers do Bem** — Módulos: Nivelamento, Básico e Fundamental. Especialização em Blue Team concluída;
+* **CCNA** — 1 (Completo), 2 (Em andamento);
 * **AWS Santander Tech Journey** — Cloud Practitioner (Em andamento);
 * **English Proficiency:** C2 Level (EF SET).
 
